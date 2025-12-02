@@ -1,0 +1,12 @@
+{
+  "name": "devops-demo",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"No tests but pipeline runs\""
+  },
+  "dependencies": {
+    "express": "^4.18.0"
+  }
+}
